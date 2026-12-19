@@ -447,3 +447,8 @@ p { margin: 0 0 1em; max-width: 40em; }
 .photo-card img.photo-card-mark { left: 50%; top: 50%; bottom: auto; width: 62%; transform: translate(-50%,-50%) rotate(4deg); filter: drop-shadow(0 0 0 var(--ink)); }
 .hero .wrap > div:first-child { min-width: 0; }
 @media (min-width: 861px) { .hero h1 { font-size: clamp(64px, 10.4vw, 150px); } .hero .photo { margin-left: 0; } }
+
+/* Anonymised version: fun facts bubble comes out of the 'Hi there!' heading */
+.about-grid .fun-facts { position: relative; right: auto; top: auto; bottom: auto; display: block; width: min(330px, 100%); margin: 40px 0 0 8px; grid-column: auto; grid-row: auto; transform: rotate(-3deg); }
+.about-grid .fun-facts::after { bottom: auto; top: -17px; left: 22%; transform: rotate(-135deg) skew(10deg, 10deg); }
+@media (min-width: 861px) and (max-width: 1060px) { .about-grid .fun-facts { width: 290px; } }
